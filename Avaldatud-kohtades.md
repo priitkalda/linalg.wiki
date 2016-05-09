@@ -1,0 +1,3 @@
+* http://linalg.azurewebsites.net/ (kuni 12. mai)
+* ülikooli server (TODO)
+* http://90.190.23.183:800/BAKA/ (ei pruugi olla alati saadaval)
